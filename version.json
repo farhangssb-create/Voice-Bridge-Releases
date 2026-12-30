@@ -1,7 +1,7 @@
 {
-  "versionCode": 42,
-  "versionName": "5.9",
-  "notes": "Voice Bridge v5.9 by Farhan Tech Lab. Beautiful voice room with round stage and audience, reactions, cover photo, theme colours, emoji button in chat, faster create and invite clicks, clearer Share Device Audio with less breaking, all permissions including storage, small fonts and full pretty screens. Deep bug checks. Made in Rajanpur, Punjab, Pakistan.",
-  "apkUrl": "https://github.com/farhangssb-create/Voice-Bridge-Releases/releases/download/v5.9/Voice-Bridge.apk",
+  "versionCode": 43,
+  "versionName": "5.10",
+  "notes": "Voice Bridge v5.10 by Farhan Tech Lab. Brand new voice room screen: dark navy with teal and violet glow, arched stage with large round avatars, host crown, speaking ring with sound bars, smaller audience avatars, fixed floating bottom bar with Chat, Speaker on and Earpiece on, big raised Mic button, Raise hand and Minimize. Chat opens as a bottom sheet. Loading skeleton with round placeholders. All room features kept: reactions, share device audio volume, stage invite mic on, room menu, invite links. Deep bug checks. Made in Rajanpur, Punjab, Pakistan.",
+  "apkUrl": "https://github.com/farhangssb-create/Voice-Bridge-Releases/releases/download/v5.10/Voice-Bridge.apk",
   "mandatory": false
 }
