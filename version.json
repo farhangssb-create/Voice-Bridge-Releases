@@ -1,1 +1,7 @@
-{"version":"5.7","versionCode":40,"apkUrl":"https://github.com/farhangssb-create/Voice-Bridge-Releases/releases/download/v5.7/Voice-Bridge-v5.7-arm64.apk","apkUrlArm64":"https://github.com/farhangssb-create/Voice-Bridge-Releases/releases/download/v5.7/Voice-Bridge-v5.7-arm64.apk","apkUrlArm":"https://github.com/farhangssb-create/Voice-Bridge-Releases/releases/download/v5.7/Voice-Bridge-v5.7-arm.apk","apkUrlStable":"https://github.com/farhangssb-create/Voice-Bridge-Releases/releases/latest/download/Voice-Bridge.apk","notes":"Voice Bridge v5.7 by Farhan Tech Lab. Voice room sound fix: normal voice now stays on until 3D spatial voice is really playing, so voice never goes silent in a room. 3D voice with wired headphones, visual stage arc, Subscribe My YouTube Channel in Connect With Us, plus deep bug checks. Home, posts, tabs, Hubs, 10 main languages, Made in Rajanpur, Punjab, Pakistan.","forceUpdate":false}
+{
+  "versionCode": 41,
+  "versionName": "5.8",
+  "notes": "Voice Bridge v5.8 by Farhan Tech Lab. Share Device Audio smoother with less breaking and volume control. Faster clicks everywhere. Clear normal voice in voice rooms. Automatic city and country from your location in profile. Better voice connection between everyone in a room. Small colourful buttons and compact pretty screens. Deep bug checks. Home, posts, tabs, Hubs, 10 main languages, Made in Rajanpur, Punjab, Pakistan.",
+  "apkUrl": "https://github.com/farhangssb-create/Voice-Bridge-Releases/releases/download/v5.8/Voice-Bridge.apk",
+  "mandatory": false
+}
