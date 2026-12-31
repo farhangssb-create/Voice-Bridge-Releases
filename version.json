@@ -1,9 +1,7 @@
 {
-  "versionCode": 49,
-  "versionName": "5.16",
-  "notes": "Voice Bridge v5.16 by Farhan Tech Lab. Host transfer and room presence fixed: host leaves or goes offline, next online person becomes host on stage. Deep bug fixes across calls, chats, hubs, notifications, permissions and accessibility. Share Device Audio removed for now. Made in Rajanpur, Punjab, Pakistan.",
-  "apkUrl": "https://github.com/farhangssb-create/Voice-Bridge-Releases/releases/download/v5.16/Voice-Bridge.apk",
+  "versionCode": 50,
+  "versionName": "5.17",
+  "apkUrl": "https://github.com/farhangssb-create/Voice-Bridge-Releases/releases/download/v5.17/Voice-Bridge.apk",
   "mandatory": false,
-  "latestVersionCode": 49,
-  "latestVersionName": "5.16"
+  "notes": "Voice Bridge v5.17 tester fixes: room list, mic speaking and muted labels, host transfer and leaving fixed; faster profile, join, create, invite and friend requests; faster stage invite and one-way voice self-heal."
 }
