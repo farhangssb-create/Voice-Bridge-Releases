@@ -1,11 +1,1 @@
-{
-  "versionCode": 54,
-  "versionName": "5.21",
-  "apkUrl": "https://github.com/farhangssb-create/Voice-Bridge-Releases/releases/download/v5.21/Voice-Bridge.apk",
-  "mandatory": false,
-  "notes": "Voice Bridge v5.21 tester: connection and crash fix. Calls connect reliably, no crash when opening the app, and the server replies correctly.",
-  "version": "5.21",
-  "apkUrlArm64": "https://github.com/farhangssb-create/Voice-Bridge-Releases/releases/download/v5.21/Voice-Bridge-v5.21-arm64.apk",
-  "apkUrlArm": "https://github.com/farhangssb-create/Voice-Bridge-Releases/releases/download/v5.21/Voice-Bridge-v5.21-arm.apk",
-  "whatIsNew": "Connection and crash fix: calls connect reliably, no crash when opening the app, and the server replies correctly."
-}
+{"version": "1.0", "versionCode": 55, "apkUrl": "https://github.com/farhangssb-create/Voice-Bridge-Releases/releases/latest/download/Voice-Bridge.apk", "apkUrlArm64": "https://github.com/farhangssb-create/Voice-Bridge-Releases/releases/download/v1.0/Voice-Bridge-v1.0-arm64.apk", "apkUrlArm": "https://github.com/farhangssb-create/Voice-Bridge-Releases/releases/download/v1.0/Voice-Bridge-v1.0-arm.apk", "notes": "Voice Bridge 1.0 first public release by Farhan Tech Lab.", "versionName": "1.0", "mandatory": false}
