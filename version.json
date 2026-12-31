@@ -1,7 +1,7 @@
 {
-  "versionCode": 51,
-  "versionName": "5.18",
-  "apkUrl": "https://github.com/farhangssb-create/Voice-Bridge-Releases/releases/download/v5.18/Voice-Bridge.apk",
+  "versionCode": 52,
+  "versionName": "5.19",
+  "apkUrl": "https://github.com/farhangssb-create/Voice-Bridge-Releases/releases/latest/download/Voice-Bridge.apk",
   "mandatory": false,
-  "notes": "Voice Bridge v5.18 tester fixes: room list, mic speaking and muted labels, host transfer and leaving fixed; faster profile, join, create, invite and friend requests; faster stage invite and one-way voice self-heal; location required for city and country in profile, exact location never shown."
+  "notes": "Voice Bridge v5.19 tester: voice connection improved with relay help for difficult internet connections, so one person voice should reach everyone. Menu, stage, mic and leaving stay fast."
 }
