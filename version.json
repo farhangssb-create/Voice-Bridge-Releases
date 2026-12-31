@@ -1,9 +1,9 @@
 {
-  "versionCode": 47,
-  "versionName": "5.14",
-  "notes": "Voice Bridge v5.14 by Farhan Tech Lab. Voice room rebuilt as a simple clear list: Stage heading, stage people rows with names, Audience heading, audience people rows with names, your own name always shows, bottom buttons below the list never covering it. Every section covers the full screen top to bottom. Chat writing box fixed at the bottom with emoji button on the left. Invite and share room link show for everyone. Share Device Audio smoother with volume control. Faster clicks. Clear normal voice in voice rooms. Automatic city and country from your location. Black and Proper dark theme options added. Deep bug checks. Made in Rajanpur, Punjab, Pakistan.",
-  "apkUrl": "https://github.com/farhangssb-create/Voice-Bridge-Releases/releases/download/v5.14/Voice-Bridge.apk",
+  "versionCode": 48,
+  "versionName": "5.15",
+  "notes": "Voice Bridge v5.15 by Farhan Tech Lab. Voice room rebuilt as a simple clear list: Stage heading, stage people rows with names, Audience heading, audience people rows with names, your own name always shows, bottom buttons below the list never covering it. Every section covers the full screen top to bottom. Chat writing box fixed at the bottom with emoji button on the left. Invite and share room link show for everyone. Share Device Audio smoother with volume control. Faster clicks. Clear normal voice in voice rooms. Automatic city and country from your location. Deep bug checks. Made in Rajanpur, Punjab, Pakistan.",
+  "apkUrl": "https://github.com/farhangssb-create/Voice-Bridge-Releases/releases/download/v5.15/Voice-Bridge.apk",
   "mandatory": false,
-  "latestVersionCode": 47,
-  "latestVersionName": "5.14"
+  "latestVersionCode": 48,
+  "latestVersionName": "5.15"
 }
