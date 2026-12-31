@@ -1,7 +1,7 @@
 {
-  "versionCode": 52,
-  "versionName": "5.19",
+  "versionCode": 53,
+  "versionName": "5.20",
   "apkUrl": "https://github.com/farhangssb-create/Voice-Bridge-Releases/releases/latest/download/Voice-Bridge.apk",
   "mandatory": false,
-  "notes": "Voice Bridge v5.19 tester: voice connection improved with relay help for difficult internet connections, so one person voice should reach everyone. Menu, stage, mic and leaving stay fast."
+  "notes": "Voice Bridge v5.20 tester: fixes for location city finding, clearer error messages, voice watchdog, notifications, permissions, hub members and links, read receipts, TalkBack Play labels, photo loading and translations in all languages."
 }
